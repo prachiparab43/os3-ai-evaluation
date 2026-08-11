@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+.venv-1/
+env/
+
+# Python environment files
+.env
+.env.*
+
+# Keep example environment files
+!.env.example
+
+# Node
+node_modules/
+dist/
+build/
+
+# Frontend environment files
+frontend/.env
+frontend/.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
